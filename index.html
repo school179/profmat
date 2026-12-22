@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЕГЭ 2027 — подготовка по предметам</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html">ЕГЭ<span>·</span>2027</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Подготовка к <em>ЕГЭ 2027</em></h1>
+      <p>Теория по каждому заданию, разбор всех прототипов с подробными решениями. Выберите предмет.</p>
+    </section>
+
+    <h2 class="section-title">Доступно</h2>
+    <div class="subjects" style="padding-bottom:0">
+      <a class="subject" href="math-profile/index.html">
+        <div class="icon">∫</div>
+        <h3>Математика (профиль)</h3>
+        <p>19 заданий: теория, прототипы и решения — от планиметрии до параметров и теории чисел.</p>
+        <div class="bar"><i id="math-bar" style="width:0%"></i></div>
+        <div class="meta"><span id="math-progress">Изучено 0 из 19</span><span class="tag">Открыть →</span></div>
+      </a>
+    </div>
+
+    <h2 class="section-title">Скоро</h2>
+    <div class="subjects">
+      <div class="subject soon"><div class="icon">√</div><h3>Математика (база)</h3><p>21 задание, практико-ориентированные задачи.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+      <div class="subject soon"><div class="icon">Аа</div><h3>Русский язык</h3><p>Орфография, пунктуация, сочинение по тексту.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+      <div class="subject soon"><div class="icon">&lt;/&gt;</div><h3>Информатика</h3><p>КЕГЭ: программирование, логика, системы счисления.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+      <div class="subject soon"><div class="icon">⚛</div><h3>Физика</h3><p>Механика, электродинамика, квантовая физика.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+      <div class="subject soon"><div class="icon">⚗</div><h3>Химия</h3><p>Неорганика, органика, расчётные задачи.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+      <div class="subject soon"><div class="icon">🧬</div><h3>Биология</h3><p>Клетка, генетика, эволюция, экология.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+      <div class="subject soon"><div class="icon">⚖</div><h3>Обществознание</h3><p>Человек, экономика, право, политика.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+      <div class="subject soon"><div class="icon">📜</div><h3>История</h3><p>История России с древности до наших дней.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+      <div class="subject soon"><div class="icon">En</div><h3>Английский язык</h3><p>Аудирование, чтение, грамматика, письмо, устная часть.</p><div class="meta"><span></span><span class="tag grey">В разработке</span></div></div>
+    </div>
+  </main>
+
+  <script>
+    try {
+      var done = JSON.parse(localStorage.getItem('ege-math-profile-done') || '[]').length;
+      document.getElementById('math-progress').textContent = 'Изучено ' + done + ' из 19';
+      document.getElementById('math-bar').style.width = (done / 19 * 100) + '%';
+    } catch (e) {}
+  </script>
+</body>
+</html>
